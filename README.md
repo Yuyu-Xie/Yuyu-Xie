@@ -34,7 +34,7 @@ Reach me: [Blog](https://example.com) · [Email](2157347311@qq.com)
 
 | Project | Overview | Tech-Stack |
 | --- | --- | --- |
-| [project-a](https://github.com/you/project-a) | 可观测性采集 Agent，日处理 2B 指标 | Go, Prometheus |
-| [project-b](https://github.com/you/project-b) | 轻量任务编排 DSL | Rust, SQLite |
+| [ReelFlow](https://github.com/Yuyu-Xie/ReelFlow) | 短视频Feed流系统 | Go, Redis, MySQL |
+| [GopherCode](https://github.com/Yuyu-Xie/GopherCode) | Go实现的终端CodingAgent | GO, Cobra, MCP |
 
 
